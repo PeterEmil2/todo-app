@@ -1,10 +1,12 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
-  </nav>
+  <navbarComp />
+
   <router-view />
 </template>
+
+<script setup>
+import navbarComp from "@/components/navbarComp";
+</script>
 
 <style lang="scss">
 #app {
